@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Markup Reference</title>
+  </head>
+  <body>
+    <h1>Page Title</h1>
+    <p>Generic sample text for markup practice and screenshot recreation.</p>
+      <ul>
+      <li><a href="#">Section One </a></li>
+      <li><a href="#">Section Two</a></li>
+      <li><a href="#">Section Three</a></li>
+      <li><a href="#">Section Four</a></li>
+      </ul>
+    
+    <hr>
+
+    <article>
+      <h2>Article Heading</h2>
+      <p>This paragraph is neutral placeholder content used to demonstrate semantic structure and generic layout tags.</p>
+      <h3>Text Elements</h3>
+      <p>This sentence includes <strong>strong text</strong>, <em>emphasized text</em>, <mark>marked text</mark>, <u>EX</u></p>
+      <p>This line shows keynoard input <kbd>key + key</kbd>, <samp>sample output</samp> Sample output, and code text <code>&lt;sample-tag&gt;</code>.</p> 
+        <p><i>prepared by:Example Name</i><br>
+        <i>Date: March 19, 2026</i></p>
+      
+      <h3>Lists and Data</h3>
+      <h4>list Example</h4>
+      
+        <ul>
+          <li>Item One</li>
+          <li>Item Two</li>
+          <li>Item Three</li>
+        </ul>
+        <h4>Ordered Example</h4>
+        <ol>
+          <li>Step One</li>
+          <li>Step Two</li>
+          <li>Step Three</li>
+        </ol>
+        
+        <table>
+          <tr>
+            <th>Column A</th>
+            <th>Column B</th>
+            <th>Column C</th>
+          </tr>
+          <tr>
+            <td><b>Row 1</b></td>
+            <td>Data 1B</td>
+            <td>Data 1C</td>
+          </tr>
+          <tr>
+            <td><b>Row 2</b></td>
+            <td>Data 2B</td>
+            <td>Data 2C</td>
+          </tr>
+          <tr>
+            <td><b>Row 3</b></td>
+            <td>Data 3B</td>
+            <td>Data 3C</td>
+          </tr>
+        </table>
+    </article>
+    <section>
+      <h3>Media Section</h3>
+      <img src="assets/image_01.png" width="400px"; height="150px" alt="Image Example">
+      
+      <p>Figure 1: Image example.</p>
+      <picture>
+        <source media="(max-width:300px)" srcset="assets/image_02.png">
+        <img width=400px src="assets/image_02.png" alt="picture Example">
+      </picture> 
+      <p>Figure 2: picture/source example.</p>
+  
+      <video  width="400px"  controls>
+        <source src="assets/the-tune.mp4" type="video/mp4" >
+      </video>
+      <p>Video:Media example.</p>
+    </section>
+
+<form>
+    <h3>Form Section</h3>
+    <fieldset>
+      <legend>Question 1</legend>
+
+      <input type="radio" id="optionA" name="option" value="option1">
+      <label for="optionA">Option A</label>
+
+      <input type="radio" id="optionB" name="option" value="option2">
+      <label for="optionB">Option B</label>
+
+      <input type="radio" id="optionC" name="option" value="option3">
+      <label for="optionC">Option C</label>
+
+    </fieldset>
+
+    <fieldset>
+      <legend>Question 2</legend>
+
+      <input type="checkbox" id="choice1" name="choices" value="choice1">
+      <label for="choice1">Choice 1</label>
+
+      <input type="checkbox" id="choice2" name="choices" value="choice2">
+      <label for="choice2">Choice 2</label>
+
+      <input type="checkbox" id="choice3" name="choices" value="choice3">
+      <label for="choice3">Choice 3</label>
+      
+    </fieldset>
+    <br>
+    <label for="value">Input Label</label>
+    <select name="values" id="value">
+      <option value="">Select Value</option>
+      <option value="value-one"> Value One</option>
+      <option value="value-two">Value Two</option>
+      <option value="value-three">Value Three</option>
+    </select>
+    <br><br>
+
+    <label for="balance">Range Input(1-10)</label>
+    <input id="balance" name="balance" min="1" max="10" type="range" value="5">
+
+    <br><br>
+
+    
+    <label for="message">Textarea Label:</label><br>
+    <textarea
+      id="message"
+      name="message"
+      rows="6"
+      cols="70"
+      placeholder="Generic Placeholder Text..."
+    ></textarea>
+    <br><br>
+    <label>Progress and Meter:</label>
+    
+    <progress value="70" max="100"></progress>
+    <meter value="0.7"></meter>
+   
+
+<br><br>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <span>|</span>
+    <button>Check Answers</button>
+
+    </form>
+  <aside>
+  <h2>Aside Heading</h2>
+
+  <p><strong>Label One:</strong> <samp>sample, sample</samp></p>
+  <p><strong>Label Two:</strong> <samp>sample, sample, sample</samp></p>
+
+<pre>
+<code>&lt;main&gt;
+ &lt;section&gt;...&lt;/section&gt;
+&lt;/main&gt;
+</code>
+</pre>
+  
+</aside>
+
+<footer>
+  <p>End of generic markup page.</p>
+</footer>
+  
+  </body>
+</html>
